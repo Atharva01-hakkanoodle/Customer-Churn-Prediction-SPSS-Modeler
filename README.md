@@ -1,22 +1,22 @@
 
-📊 Customer Churn Prediction (SPSS Modeler)
+# 📊 Customer Churn Prediction (SPSS Modeler)
 🏫 Babu Banarasi Das University
 Submitted To: Mr. Ayushman Bhadauriya
 
 Submitted By: Atharva Maurya
 
-🧠 Project Overview
+# 🧠 Project Overview
 This project focuses on predicting customer churn using IBM SPSS Modeler.
 
 The analysis is based on the dataset telco x modeling data, containing customer demographics, service usage, and churn information.
 The objective is to identify customers who are most likely to leave (churn) and help organizations take proactive steps to retain them.
 
-🧩 Tools & Technologies
+# 🧩 Tools & Technologies
 ·	IBM SPSS Modeler
 ·	Excel (Data Source)
 ·	CHAID Decision Tree Algorithm
 
-⚙️ Project Workflow
+# ⚙️ Project Workflow
 1. Excel Node (Data Import)
 Imported the dataset telco x modeling data containing customer details, usage info, and churn status.
 2. Filter Node
@@ -44,12 +44,12 @@ Refined and organized churn probabilities for analysis.
 12. Final Filter & Output Table
 Generated the final list of churned customers for business insights and reporting.
 
-🧾 Results
+# 🧾 Results
 ·	Successfully predicted customer churn using CHAID Decision Tree.
 ·	Identified customers with >94% probability of churn.
 ·	Created a complete predictive pipeline — from data preparation to deployment.
 
-💡 Conclusion
+# 💡 Conclusion
 Using IBM SPSS Modeler, this project demonstrates an end-to-end churn prediction process.
 
 The model enables organizations to:
@@ -57,12 +57,12 @@ The model enables organizations to:
 ·	Understand churn-driving factors.
 ·	Develop targeted retention strategies.
 
-📈 Model Used
+# 📈 Model Used
 CHAID (Chi-squared Automatic Interaction Detector):
 ·	A decision tree algorithm that splits data based on statistical significance.
 ·	Ideal for categorical predictors and interpretable results.
 
-🧑‍💻 Author
+# 🧑‍💻 Author
 Atharva Maurya
 
 📍 Babu Banarasi Das University
